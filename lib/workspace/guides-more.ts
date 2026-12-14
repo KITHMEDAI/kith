@@ -258,9 +258,10 @@ export const MORE_GUIDES: Guide[] = [
     useCase: 'incident-reports',
     title: 'Aged care SIRS reporting: Priority 1 vs Priority 2',
     seoTitle: 'SIRS Aged Care: Priority 1 vs Priority 2 Reporting Times | Kith',
+    tool: { href: '/tools/sirs-checker', label: 'Open the SIRS checker', text: 'Not sure which priority an incident is? Answer 4 quick questions in our free SIRS checker and get the priority and your deadline.' },
     seoDescription: 'The Serious Incident Response Scheme (SIRS) for aged care explained: the 8 incident types, Priority 1 (24 hours) vs Priority 2 (30 days), and how to write the record.',
     published: D,
-    updated: D,
+    updated: '2026-12-14',
     summary: 'Under the Serious Incident Response Scheme (SIRS), aged care providers must report serious incidents to the Aged Care Quality and Safety Commission. Priority 1 incidents must be reported within 24 hours of becoming aware. All other reportable incidents are Priority 2 and must be reported within 30 days.',
     sections: [
       {

@@ -32,6 +32,7 @@ export interface Guide {
   exampleIntro: string;
   faq: Faq[];
   sources: { label: string; url: string }[];
+  tool?: { href: string; label: string; text: string }; // free interactive tool shown near the top
 }
 
 const BASE_GUIDES: Guide[] = [

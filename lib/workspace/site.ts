@@ -20,7 +20,7 @@ export const WS_DESCRIPTION =
 export const WS_PAGES_UPDATED = {
   home: '2026-11-07',
   useCases: '2026-11-07',
-  guides: '2026-11-07',          // the /guides index (each guide has its own `updated`)
+  guides: '2026-12-14',          // the /guides index (each guide has its own `updated`)
   help: '2026-10-25',
   privacy: '2026-11-07',
   terms: '2026-10-25',

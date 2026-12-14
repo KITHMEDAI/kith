@@ -71,6 +71,13 @@ export default function GuidePage({ params }: { params: { slug: string } }) {
           <p className="mt-2 text-sm text-slate-500">Updated {longDate(g.updated)} · Australia</p>
           <p className="mt-6 rounded-2xl border border-violet-100 bg-white p-5 text-base leading-relaxed text-slate-800">{g.summary}</p>
 
+          {g.tool && (
+            <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-amber-200 bg-amber-50 p-4 sm:flex-row sm:items-center sm:justify-between">
+              <p className="text-sm leading-relaxed text-slate-800"><b>Free tool.</b> {g.tool.text}</p>
+              <a href={g.tool.href} className={`${btn} shrink-0 bg-slate-900 py-2.5 text-white hover:bg-slate-700`}>{g.tool.label} <ArrowRight className="h-4 w-4" aria-hidden /></a>
+            </div>
+          )}
+
           {u && (
             <div className="mt-6 flex flex-col gap-3 rounded-2xl border border-violet-200 bg-violet-50 p-4 sm:flex-row sm:items-center sm:justify-between">
               <p className="text-sm leading-relaxed text-slate-800">

@@ -20,6 +20,7 @@ function workspaceSitemap(): MetadataRoute.Sitemap {
     ...PUBLIC_USE_CASE_PATHS.map(path => ({ url: `${WS_URL}${path}`, lastModified: WS_PAGES_UPDATED.useCases, changeFrequency: 'monthly' as const, priority: 0.9 })),
     { url: `${WS_URL}/guides`, lastModified: WS_PAGES_UPDATED.guides, changeFrequency: 'weekly', priority: 0.7 },
     ...GUIDES.map(g => ({ url: `${WS_URL}/guides/${g.slug}`, lastModified: g.updated, changeFrequency: 'monthly' as const, priority: 0.8 })),
+    { url: `${WS_URL}/tools/sirs-checker`, lastModified: '2026-12-14', changeFrequency: 'monthly', priority: 0.9 },
     { url: `${WS_URL}/help`, lastModified: WS_PAGES_UPDATED.help, changeFrequency: 'yearly', priority: 0.4 },
     { url: `${WS_URL}/privacy`, lastModified: WS_PAGES_UPDATED.privacy, changeFrequency: 'yearly', priority: 0.3 },
     { url: `${WS_URL}/terms`, lastModified: WS_PAGES_UPDATED.terms, changeFrequency: 'yearly', priority: 0.3 },

@@ -26,6 +26,11 @@ export default function GuidesPage() {
         <p className="mt-3 max-w-2xl text-base leading-relaxed text-slate-600">
           How to write the notes and records your work depends on, with the Australian rules that apply and a worked example in each.
         </p>
+        <a href="/tools/sirs-checker" className="mt-6 block rounded-2xl border border-amber-200 bg-amber-50 p-5 transition hover:border-amber-300 hover:shadow-sm">
+          <p className="text-xs font-medium uppercase tracking-wide text-amber-700">Free tool</p>
+          <h2 className="mt-1 text-lg font-semibold">SIRS checker: is it Priority 1 or Priority 2?</h2>
+          <p className="mt-2 text-sm leading-relaxed text-slate-600">Answer a few questions to see whether an aged care incident is reportable, its priority and your notification deadline.</p>
+        </a>
         <div className="mt-8 grid gap-4 sm:grid-cols-2">
           {GUIDES.map(g => (
             <a key={g.slug} href={`/guides/${g.slug}`} className="rounded-2xl border border-slate-200 bg-white p-5 transition hover:border-violet-300 hover:shadow-sm">

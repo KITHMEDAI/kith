@@ -134,6 +134,7 @@ export function Footer() {
         </nav>
         <span className="flex gap-4">
           <a href="/guides" className="hover:text-slate-800">Guides</a>
+          <a href="/tools/sirs-checker" className="hover:text-slate-800">SIRS checker</a>
           <a href="/privacy" className="hover:text-slate-800">Privacy</a>
           <a href="/terms" className="hover:text-slate-800">Terms</a>
           <a href="/help" className="hover:text-slate-800">Contact</a>
